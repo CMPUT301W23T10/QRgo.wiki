@@ -1,0 +1,16 @@
+Welcome to the QRgo wiki!
+
+[Project Problem Description [eClass]](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6767418)
+
+## MEMBERS
+NAME | EMAIL
+-- | --
+Raj Hazarika | hazarika@ualberta.ca
+Fardeen Faisal | ff@ualberta.ca
+Akarshan Mishra | akarshan@ualberta.ca
+Taylor Curran | tcurran@ualberta.ca
+Justin Reesor | jreesor@ualberta.ca
+Lucas Rasmusson | ljrasmus@ualberta.ca
+
+## MEETING MINUTES
+* 01-February-2023
