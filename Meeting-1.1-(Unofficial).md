@@ -16,3 +16,4 @@
 
 ## Progress
 ![meeting](https://user-images.githubusercontent.com/53789599/216855214-254c8811-d5ad-4f73-b301-6836aba32289.png)
+![Untitled_2](https://user-images.githubusercontent.com/53789599/216870740-ba5fd5dd-819f-4679-8bd1-b1d4244d89cb.jpg)
