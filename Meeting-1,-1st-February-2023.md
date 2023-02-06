@@ -18,17 +18,17 @@
 ### Raj
 * Creating the wiki.
 * Contributing to the UI design.
-### AKARSHAN:
+### Akarshan:
 * Leading UI design.
-### FARDEEN:
+### Fardeen:
 * Contributing to the wiki.
-* Contributing to OOA.
-* Contributing to the product backlog.
-### TAYLOR:
+* Contributing to the Object Oriented Analysis (OOA).
+* Leading the product backlog.
+### Taylor:
 * Contributing to UI design.
-### LUCAS:
-* Leading in OOA.
-### JUSTIN:
+### Lucas:
+* Leading the Object Oriented Analysis (OOA).
+### Justin:
 * Contributing to the product backlog.
 
 
