@@ -17,12 +17,12 @@ Lucas Rasmusson | ljrasmus@ualberta.ca
 * [05-February-2023 (Unofficial)](https://github.com/CMPUT301W23T10/QRgo/wiki/Meeting-1.1-(Unofficial))
 
 ## Project Deliverables
-* Part 1
-** [Team](https://github.com/CMPUT301W23T10/QRgo/blob/main/doc/team.txt)
-* Part 2
-** CRC Cards
-** Product Backlog
-** UI Design And Storyboard
+#### Part 1
+ * [Team](https://github.com/CMPUT301W23T10/QRgo/blob/main/doc/team.txt)
+#### Part 2
+ * CRC Cards
+ * Product Backlog
+ * UI Design And Storyboard
 
 ## References
 * [dribble.com](https://dribbble.com/)
