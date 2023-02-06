@@ -29,7 +29,6 @@
 ### Lucas:
 * Leading the Object Oriented Analysis (OOA).
 ### Justin:
-* Contributing to the product backlog.
 * Contributing to the UI design.
 * Logo design.
 
