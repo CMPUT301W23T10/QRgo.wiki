@@ -1,3 +1,4 @@
+### [HOME](https://github.com/CMPUT301W23T10/QRgo/wiki)
 # MEETING NOTES
 ## Wednesday, February 01, 2023
 ### Attendance
