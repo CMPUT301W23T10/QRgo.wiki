@@ -20,7 +20,7 @@
 ### AKARSHAN:
 * Leading UI design.
 ### FARDEEN:
-*Contributing to the wiki.
+* Contributing to the wiki.
 * Contributing to OOA.
 * Contributing to the product backlog.
 ### TAYLOR:
