@@ -1,6 +1,6 @@
 ### [HOME](https://github.com/CMPUT301W23T10/QRgo/wiki)
 # MEETING NOTES
-## Wednesday, February 1.1, 2023
+## Wednesday, February 5, 2023
 ### Attendance
 - [x] Raj Hazarika
 - [ ] Fardeen Faisal
