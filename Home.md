@@ -21,7 +21,7 @@ Lucas Rasmusson | ljrasmus@ualberta.ca
  * [Team](https://github.com/CMPUT301W23T10/QRgo/blob/main/doc/team.txt)
 #### Part 2
  * CRC Cards
- * Product Backlog
+ * [Product Backlog](https://github.com/orgs/CMPUT301W23T10/projects/1)
  * UI Design And Storyboard
 
 ## References
