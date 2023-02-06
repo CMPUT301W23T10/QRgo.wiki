@@ -14,3 +14,8 @@ Lucas Rasmusson | ljrasmus@ualberta.ca
 
 ## MEETING MINUTES
 * [01-Februart-2023](https://github.com/CMPUT301W23T10/QRgo/wiki/Meeting-01-February-2023)
+
+## REFERENCES
+* [dribble.com](https://dribbble.com/)
+* [figma.com](https://www.figma.com/)
+* [lucidchart.com](https://www.lucidchart.com/)
