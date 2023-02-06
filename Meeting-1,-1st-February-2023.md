@@ -1,5 +1,5 @@
 ### [HOME](https://github.com/CMPUT301W23T10/QRgo/wiki)
-# MEETING NOTES
+# Meeting Notes
 ## Wednesday, February 01, 2023
 ### Attendance
 - [x] Raj Hazarika
