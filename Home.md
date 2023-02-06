@@ -2,7 +2,7 @@ Welcome to the QRgo wiki!
 
 [Project Problem Description [eClass]](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6767418)
 
-## MEMBERS
+## Members
 NAME | EMAIL
 -- | --
 Raj Hazarika | hazarika@ualberta.ca
@@ -12,11 +12,11 @@ Taylor Curran | tcurran@ualberta.ca
 Justin Reesor | jreesor@ualberta.ca
 Lucas Rasmusson | ljrasmus@ualberta.ca
 
-## MEETING MINUTES
+## Meeting Minutes
 * [01-February-2023](https://github.com/CMPUT301W23T10/QRgo/wiki/Meeting-1,-1st-February-2023)
 * [05-February-2023 (Unofficial)](https://github.com/CMPUT301W23T10/QRgo/wiki/Meeting-1.1-(Unofficial))
 
-## REFERENCES
+## References
 * [dribble.com](https://dribbble.com/)
 * [figma.com](https://www.figma.com/)
 * [lucidchart.com](https://www.lucidchart.com/)
