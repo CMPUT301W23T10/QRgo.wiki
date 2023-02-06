@@ -13,7 +13,8 @@ Justin Reesor | jreesor@ualberta.ca
 Lucas Rasmusson | ljrasmus@ualberta.ca
 
 ## MEETING MINUTES
-* [01-Februart-2023](https://github.com/CMPUT301W23T10/QRgo/wiki/Meeting-01-February-2023)
+* [01-February-2023](https://github.com/CMPUT301W23T10/QRgo/wiki/Meeting-01-February-2023)
+* [05-February-2023](https://github.com/CMPUT301W23T10/QRgo/wiki/Meeting-1.1-(Unofficial))
 
 ## REFERENCES
 * [dribble.com](https://dribbble.com/)
