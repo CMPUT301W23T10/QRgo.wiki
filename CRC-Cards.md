@@ -69,7 +69,7 @@ n/a | QRScore
 Responsibilities | Collaborators
 --|--
 Have QRScore to be compared to Player | Player
--Store info about each QRScore and location corresponding to each QRCode | Geolocation
+Store info about each QRScore and location corresponding to each QRCode | Geolocation
 n/a | QRScore
 n/a | Photo
 
