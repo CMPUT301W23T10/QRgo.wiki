@@ -1,6 +1,6 @@
 Welcome to the QRgo wiki!
 
-![Final_Logo_Transparent](https://user-images.githubusercontent.com/53789599/218281330-4c89622f-9210-4a25-8e5e-24b83f2e58f8.png)
+![Final_Logo_Transparent](https://user-images.githubusercontent.com/53789599/218281407-47d16420-3fa9-46aa-97b7-c290a20c7113.png)
 
 [Project Problem Description [eClass]](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6767418)
 
