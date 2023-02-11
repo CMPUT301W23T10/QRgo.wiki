@@ -3,11 +3,14 @@
 ### Player
 Responsibilities | Collaborators
 --|--
-Use Camera to scan QRCodes | Camera
+Use Device to add physical QR(Physical) | Device
 Move from location to location | Account
-n/a | QRCode
-n/a | Geolocation
-n/a | Photo
+Navigate System | QR(Physical)
+Comment and interact with OtherUser and QR(Virtual) | Geolocation
+Can interact with other Player | Photo
+n/a | System
+n/a | OtherUser
+n/a | QR(Virtual)
 
 ### Photo
 Responsibilities | Collaborators
@@ -17,7 +20,7 @@ Capture info about QRCode return value | System
 n/a | QRCode
 n/a | Player
 
-### Camera
+### Device
 Responsibilities | Collaborators
 --|--
 Take photos of location | Photo
@@ -60,16 +63,9 @@ n/a | QRScore
 ### Account
 Responsibilities | Collaborators
 --|--
-Store Player's QRScore | Account
-Store info about each QRScore and location corresponding to each QRCode | Player
-Store photos associated with account | Geolocation
-n/a | QRScore
-
-### OtherUser
-Responsibilities | Collaborators
---|--
-Have QRScore to be compared to Player | Player
-Store info about each QRScore and location corresponding to each QRCode | Geolocation
-n/a | QRScore
-n/a | Photo
+Retrieves and displays all Player related information from Database | Database
+Provides option to sort and summarize Player related information | Player
+Store photos associated with account | QR(Physical)
+Can be searched for by other Player | QR(Virtual)
+n/a | System
 
