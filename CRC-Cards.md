@@ -12,12 +12,39 @@ n/a | System
 n/a | OtherUser
 n/a | QR(Virtual)
 
+### System
+Responsibilities | Collaborators
+--|--
+Provide ability for Player to navigate QRGO | Account
+Convert QR(Physical) into QR(Virtual) | QR(Physical)
+Allow Player to take Photo | Camera
+Provide Player Geolocation | Geolocation
+n/a | QR(Virtual)
+n/a | Photo
+
+### Account
+Responsibilities | Collaborators
+--|--
+Retrieves and displays all Player related information from Database | Database
+Provides option to sort and summarize Player related information | Player
+Store photos associated with account | QR(Physical)
+Can be searched for by other Player | QR(Virtual)
+n/a | System
+
+### Database
+Responsibilities | Collaborators
+--|--
+Store Account and Player associated data | Account
+Store QR(Virtual) | QR(Virtual)
+Track ownership of QRVirtual | System
+n/a | Player
+
 ### Photo
 Responsibilities | Collaborators
 --|--
-Taken by Player with Camera | Camera
-Capture info about QRCode return value | System
-n/a | QRCode
+Taken by Player with Device | Device
+Capture info about QR(Physical) | System
+n/a | QR(Physical) 
 n/a | Player
 
 ### Device
@@ -31,41 +58,25 @@ n/a | Player
 ### Geolocation
 Responsibilities | Collaborators
 --|--
-Contain a QRCode | Camera
-Visited by Player and Camera | System
-logged into System | QRCode
+Contain a QR(Physical) | Device
+Visited by Player and Device | System
+Logged into System | QR(Physical)
 n/a | Player
 
-### QRCode
+### QR(Physical)
 Responsibilities | Collaborators
 --|--
-To be scanned by player using the camera | Camera
-Contain information about QRscore | Geolocation
-n/a | QRScore
+Scanned by Player using Device | Device
+Provides Geolocation information | Geolocation
+Provides information for QRVirtual | QR(Virtual)
 n/a | Player
 
-### QRScore
+### QR(Virtual)
 Responsibilities | Collaborators
 --|--
-Contain information about Player’s score | Account
-Contained within the Accout | Player
-n/a | QRCode
+Stored within Database | Database
+Associated with Account and has comments | Account
+Have associated metadata of QR(Physical) | QR(Physical)
+Virtual representation of QR(Physical) | Player
 
-### System
-Responsibilities | Collaborators
---|--
-Convert QRCode into QRScore from Camera via a Photo and store it in Account| Account
-n/a | Photo
-n/a | Camera
-n/a | QRCode
-n/a | QRScore
-
-### Account
-Responsibilities | Collaborators
---|--
-Retrieves and displays all Player related information from Database | Database
-Provides option to sort and summarize Player related information | Player
-Store photos associated with account | QR(Physical)
-Can be searched for by other Player | QR(Virtual)
-n/a | System
 
