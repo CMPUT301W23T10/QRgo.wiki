@@ -1,3 +1,4 @@
+### [HOME](https://github.com/CMPUT301W23T10/QRgo/wiki)
 # QR scanning stories
 <img width="2227" alt="1" src="https://user-images.githubusercontent.com/93630550/218292288-451491f9-3fc6-49bc-aaae-14d6c567a681.png">
 
