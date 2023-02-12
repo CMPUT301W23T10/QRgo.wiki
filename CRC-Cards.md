@@ -29,14 +29,14 @@ Retrieves and displays all Player related information from Database | Database
 Provides option to sort and summarize Player related information | Player
 Store photos associated with account | QR(Physical)
 Can be searched for by other Player | QR(Virtual)
-n/a | System
+Display scoring summary | System
 
 ### Database
 Responsibilities | Collaborators
 --|--
 Store Account and Player associated data | Account
 Store QR(Virtual) | QR(Virtual)
-Track ownership of QRVirtual | System
+Track ownership of QR(Virtual) | System
 n/a | Player
 
 ### Photo
@@ -78,5 +78,3 @@ Stored within Database | Database
 Associated with Account and has comments | Account
 Have associated metadata of QR(Physical) | QR(Physical)
 Virtual representation of QR(Physical) | Player
-
-
