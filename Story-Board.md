@@ -16,3 +16,5 @@
 # Geo-location based search stories 
 <img width="2310" alt="6" src="https://user-images.githubusercontent.com/93630550/218292914-817ce165-4171-4000-a20e-92e8ed43827f.png">
 
+# Figma mockup
+https://www.figma.com/proto/75vDgyZXipsKMDSnDs4TsE/QR_GO?node-id=345%3A141&scaling=scale-down&page-id=0%3A1&starting-point-node-id=345%3A141
