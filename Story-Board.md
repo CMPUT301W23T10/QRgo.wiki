@@ -1,0 +1,18 @@
+# QR scanning stories
+<img width="2227" alt="1" src="https://user-images.githubusercontent.com/93630550/218292288-451491f9-3fc6-49bc-aaae-14d6c567a681.png">
+
+# QR details stories
+<img width="1302" alt="2" src="https://user-images.githubusercontent.com/93630550/218292310-72504c31-e689-48f2-a2da-9cf02bbfc095.png">
+
+# User profile stories 
+<img width="1944" alt="3" src="https://user-images.githubusercontent.com/93630550/218292333-bdc8688d-5757-43d9-be7c-0943ad75785b.png">
+
+# Current User QR stories 
+<img width="1969" alt="4" src="https://user-images.githubusercontent.com/93630550/218292351-ece4770e-51c3-496d-aaf1-b880b19d26a9.png">
+
+# Leaderboard / All Users / User ranking stories 
+<img width="2190" alt="5-min" src="https://user-images.githubusercontent.com/93630550/218292450-5182bc8e-f272-478c-b2b7-4c92845976ec.png">
+
+# Geo-location based search stories 
+<img width="2404" alt="6" src="https://user-images.githubusercontent.com/93630550/218292527-4151a208-62d4-420e-a1c7-7b70a600f042.png">
+
