@@ -14,5 +14,5 @@
 <img width="2190" alt="5-min" src="https://user-images.githubusercontent.com/93630550/218292450-5182bc8e-f272-478c-b2b7-4c92845976ec.png">
 
 # Geo-location based search stories 
-<img width="2404" alt="6" src="https://user-images.githubusercontent.com/93630550/218292527-4151a208-62d4-420e-a1c7-7b70a600f042.png">
+<img width="2310" alt="6" src="https://user-images.githubusercontent.com/93630550/218292914-817ce165-4171-4000-a20e-92e8ed43827f.png">
 
