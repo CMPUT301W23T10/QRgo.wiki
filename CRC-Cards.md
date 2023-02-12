@@ -1,3 +1,4 @@
+### [HOME](https://github.com/CMPUT301W23T10/QRgo/wiki)
 ## CRC Cards
 
 ### Player
