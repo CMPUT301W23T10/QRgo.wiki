@@ -25,7 +25,8 @@ Lucas Rasmusson | ljrasmus@ualberta.ca
 #### Part 2
  * [CRC Cards](https://github.com/CMPUT301W23T10/QRgo/wiki/CRC-Cards)
  * [Product Backlog](https://github.com/CMPUT301W23T10/QRgo/wiki/Product-Backlog)
- * UI Design And Storyboard
+ * [UI Design](https://github.com/CMPUT301W23T10/QRgo/wiki/UI-Mockup)
+ * [Storyboard](https://github.com/CMPUT301W23T10/QRgo/wiki/Story-Board)
 
 ## References
 * [dribble.com](https://dribbble.com/)
