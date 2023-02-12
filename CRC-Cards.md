@@ -6,7 +6,7 @@ Responsibilities | Collaborators
 Use Device to add physical QR(Physical) | Device
 Move from location to location | Account
 Navigate System | QR(Physical)
-Comment and interact with OtherUser and QR(Virtual) | Geolocation
+Comment and interact with Players and QR(Virtual) | Geolocation
 Can interact with other Player | Photo
 Can add comments | System
 n/a | OtherUser
@@ -68,8 +68,8 @@ n/a | Player
 Responsibilities | Collaborators
 --|--
 Scanned by Player using Device | Device
-Provides Geolocation information | Geolocation
-Provides information for QRVirtual | QR(Virtual)
+Provides information for QRVirtual | Geolocation
+n/a | QR(Virtual)
 n/a | Player
 
 ### QR(Virtual)
