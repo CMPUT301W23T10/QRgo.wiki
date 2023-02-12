@@ -8,7 +8,7 @@ Move from location to location | Account
 Navigate System | QR(Physical)
 Comment and interact with OtherUser and QR(Virtual) | Geolocation
 Can interact with other Player | Photo
-n/a | System
+Can add comments | System
 n/a | OtherUser
 n/a | QR(Virtual)
 
@@ -30,6 +30,7 @@ Provides option to sort and summarize Player related information | Player
 Store photos associated with account | QR(Physical)
 Can be searched for by other Player | QR(Virtual)
 Display scoring summary | System
+Show Player comments | n/a
 
 ### Database
 Responsibilities | Collaborators
