@@ -58,7 +58,7 @@ Return a list of QR(virtual) from database as either full list, based on ownersh
 have sort options that convey ranking based on score | Database
 allow players to easily navigate between detailed descriptions of each QR(virtual) in the list | Account
 
-### MapView
+### Map
 Responsibilities | Collaborators
 --|--
 Show an interactive map with QR(physical) locations in relation to player or QR(virtual) | Player
@@ -72,7 +72,6 @@ Responsibilities | Collaborators
 Scanned by Player using Device | Device
 Provides information for QR(Virtual) | Geolocation
 n/a | Player
-n/a | Device
 
 ### Device
 Responsibilities | Collaborators
