@@ -7,9 +7,8 @@ Responsibilities | Collaborators
 Use Device to add QR(Physical) | Device
 Maintain QR(virtual) collection | Account
 Navigate System | QR(Physical)
-Comment and interact with Players and QR(Virtual) | Geolocation
+Comment and interact with QR(Virtual) | Geolocation
 Can interact with other Player via accounts | Photo
-Can add comments | System
 n/a | QR(virtual)
 
 
@@ -18,7 +17,7 @@ Responsibilities | Collaborators
 --|--
 Store Account and Player associated data | Account
 Store QR(Virtual) | QR(Virtual)
-add new QR(virtual) not already in the system | n/a
+add new QR(virtual) not already in the system via provided hash | n/a
 add and remove owners of existing QR(virtual) | n/a
 add and remove comments on existing QR(virtual) | n/a
 validate uniqueness of account name | n/a
@@ -31,9 +30,9 @@ Provides summary statistics for QR(virtual) collection | Player
 Maintain ownership data of the player's QR(virtual) collection and written comments | QR(Physical)
 Can be searched for by other Player | QR(Virtual)
 Show Player comments | QR(Virtual)ListView
-provide navigation tools to view a players collection | n/a
+provide navigation tools to view a players collection and map | n/a
 
-### AccountListView
+### ListOfAccounts
 Responsibilities | Collaborators
 --|--
 Return a list of accounts from database as either a full list or based on search | Player
@@ -52,7 +51,7 @@ calculate score, name, and visual representation from QR(physical) hash) | n/a
 allow player to find nearby QR(virtual) | n/a
 respect player's privacy settings regarding location when adding new code | n/a
 
-### QR(virtual)ListView
+### ListOfQR(virtual)
 Responsibilities | Collaborators
 --|--
 Return a list of QR(virtual) from database as either full list, based on ownership ie, view only my codes, or location | Player
@@ -81,6 +80,8 @@ Responsibilities | Collaborators
 Take photos of location | Photo
 Scan QRCodes | QRCode(Physical)
 provide location data of player | Player
+hash an incoming scanned QR(Physical) | n/a
+respect privacy setting when deciding on required fields of an incoming QR(Physical) | n/a
 
 ### Photo
 Responsibilities | Collaborators
