@@ -1,11 +1,11 @@
 ### [HOME](https://github.com/CMPUT301W23T10/QRgo/wiki)
 # Meeting Notes
-## Wednesday, February 08, 2023
+## Wednesday, February 15, 2023
 ### Attendance
-- [ ] Raj Hazarika
-- [ ] Fardeen Faisal
-- [ ] Akarshan Mishra
+- [x] Raj Hazarika
+- [x] Fardeen Faisal
+- [x] Akarshan Mishra
 - [x] Taylor Curran
-- [x] Justin Ressor
+- [ ] Justin Ressor
 - [x] Lucas Rasmusson
 
