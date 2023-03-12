@@ -2,10 +2,10 @@
 # Meeting Notes
 ## Wednesday, February 15, 2023
 ### Attendance
-- [x] Raj Hazarika
-- [x] Fardeen Faisal
-- [x] Akarshan Mishra
+- [ ] Raj Hazarika
+- [ ] Fardeen Faisal
+- [ ] Akarshan Mishra
 - [x] Taylor Curran
-- [ ] Justin Ressor
+- [x] Justin Ressor
 - [x] Lucas Rasmusson
 
