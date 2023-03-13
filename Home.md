@@ -30,6 +30,8 @@ Lucas Rasmusson | ljrasmus@ualberta.ca
  * [Product Backlog](https://github.com/CMPUT301W23T10/QRgo/wiki/Product-Backlog)
  * [UI Design](https://github.com/CMPUT301W23T10/QRgo/wiki/UI-Mockup)
  * [Storyboard](https://github.com/CMPUT301W23T10/QRgo/wiki/Story-Board)
+#### Part 3
+
 
 ## References
 * [dribble.com](https://dribbble.com/)
