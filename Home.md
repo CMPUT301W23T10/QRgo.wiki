@@ -31,6 +31,7 @@ Lucas Rasmusson | ljrasmus@ualberta.ca
  * [UI Design](https://github.com/CMPUT301W23T10/QRgo/wiki/UI-Mockup)
  * [Storyboard](https://github.com/CMPUT301W23T10/QRgo/wiki/Story-Board)
 #### Part 3
+ * [UML Diagram](https://github.com/CMPUT301W23T10/QRgo/wiki/UML-Diagram)
 
 
 ## References
