@@ -15,3 +15,18 @@
 * The team also discussed the feedback received from the previous checkpoint and distributed tasks to resolve the issues. This ensures that the team is continuously improving the quality of the code and addressing any concerns or issues that were previously identified.
 * Another task that was discussed was the completion of the UML diagram, which involves allocating tasks to ensure it is completed before the checkpoint deadline.
 * By addressing feedback and continuously improving the code, the team is working towards creating a high-quality product that meets the necessary requirements.
+
+# Assigned Tasks
+### Raj
+* Finalise all the implementation for the geolocation.
+### Akarshan:
+* Finalise all the pages for the app, XML for all the landing pages.
+### Fardeen:
+* Implement and finalize the firebase connecting functions. 
+* Suggest improvements for all the other classes.
+### Taylor:
+* Finish up connecting the sign-up page with the firebase connect.
+### Lucas:
+* Implementing search functions and integrating them with the firebase.
+### Justin:
+* Storing the QR Code in the firebase and asking for user permissions for location.
