@@ -16,3 +16,17 @@
 * User stories for the next checkpoint were discussed, and decisions were made regarding which ones to prioritize.
 * It is important to keep track of the distribution of work and progress made by each team member to ensure accountability and effective collaboration.
 * Feedback on previous submissions is crucial to improve the quality of work and avoid mistakes in future checkpoints.
+
+# Assigned Tasks
+### Raj
+* Make a map for the app.
+### Akarshan:
+* Make homepage, QR profile page, and user page.
+### Fardeen:
+* Make the database functions.
+### Taylor:
+* Create the sign-up menu.
+### Lucas:
+* Implementing search functions.
+### Justin:
+* Implementing scanning of the QR code.
