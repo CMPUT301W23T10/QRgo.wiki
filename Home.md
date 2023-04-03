@@ -21,6 +21,7 @@ Lucas Rasmusson | ljrasmus@ualberta.ca
 * [15-February-2023](https://github.com/CMPUT301W23T10/QRgo/wiki/Meeting-3,-15th-February-2023)
 * [22-February-2023](https://github.com/CMPUT301W23T10/QRgo/wiki/Meeting-4,-22nd-February-2023)
 * [1-March-2023](https://github.com/CMPUT301W23T10/QRgo/wiki/Meeting-5,-1st-March-2023)
+* [8-March-2023](https://github.com/CMPUT301W23T10/QRgo/wiki/Meeting-6,-8th-March-2023)
 
 ## Project Deliverables
 #### Part 1
