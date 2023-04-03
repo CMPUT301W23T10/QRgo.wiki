@@ -1,5 +1,5 @@
 ### [HOME](https://github.com/CMPUT301W23T10/QRgo/wiki)
-<img width="636" alt="flow" src="https://user-images.githubusercontent.com/93630550/218292714-fca4f3db-733f-4091-b47b-fb3068f17515.png">
+![UI Mockup](https://user-images.githubusercontent.com/93630550/229614119-c04336eb-9885-43aa-9d4b-ed8230be22e0.png)
 
 # Figma mockup
 
