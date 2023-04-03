@@ -16,3 +16,17 @@
 * The team discussed the presentation of the app for the next checkpoint, which ensures that everyone is prepared and knows what to expect.
 * The feedback received from previous checkpoints was also discussed, and tasks were allocated to resolve the feedback. This ensures that the team is continuously improving the quality of the app and addressing any concerns or issues that were previously identified.
 * By resolving feedback and continuously improving the app, the team is working towards creating a high-quality product that meets the necessary requirements.
+
+# Assigned Tasks
+### Raj
+* Writing test cases, polishing previous codes.
+### Akarshan:
+* Writing test cases, and polishing previous codes.
+### Fardeen:
+* Writing test cases, and polishing previous codes.
+### Taylor:
+* Writing test cases, and polishing previous codes.
+### Lucas:
+* Writing test cases, and polishing previous codes.
+### Justin:
+* Writing test cases, and polishing previous codes.
