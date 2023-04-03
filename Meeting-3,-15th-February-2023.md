@@ -9,3 +9,10 @@
 - [x] Justin Ressor
 - [x] Lucas Rasmusson
 
+## Key takeaways
+* The meeting was focused on the upcoming checkpoint for "Project Part 3 - Half-Way Checkpoint."
+* The work for the checkpoint was discussed and distributed among the team members.
+* The meeting also included a discussion on the previous checkpoint submissions and feedback was given on the work done by each team member.
+* User stories for the next checkpoint were discussed, and decisions were made regarding which ones to prioritize.
+* It is important to keep track of the distribution of work and progress made by each team member to ensure accountability and effective collaboration.
+* Feedback on previous submissions is crucial to improve the quality of work and avoid mistakes in future checkpoints.
